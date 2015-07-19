@@ -6,6 +6,5 @@ The other fascinating technology from about that era was the Apollo Guidance Com
 
 This is a work in progress so stay tuned...  I will put up some pictures and a few documents soon.
 
-## Some useful links:  
-[Emma02](http://emma02.hobby-site.com/)
-[A18 Cross Assembler](http://www.retrotechnology.com/memship/a18.html)
+## Some useful links: 
+ If you don't happen to have a 1979 COSMAC you can still run this program using this very nice simulator.  This emulator made writing debugging this extremely easy.  [Emma02](http://emma02.hobby-site.com/)  These tools were not available  when I struggled with writing software, this along with this cross assembler [A18 Cross Assembler](http://www.retrotechnology.com/memship/a18.html)
