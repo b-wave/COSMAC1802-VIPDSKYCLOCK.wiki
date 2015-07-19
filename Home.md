@@ -2,17 +2,44 @@
 
 This project started as a test to see if a COSMAC 1082 VIP Microcomputer I built back in 1979 - 1980 still worked.  It had been sitting on a shelf in my garage (not the cleanest environment) and was covered with dust and cobwebs.  This version was actually the 3rd version I built which was a clone of the RCA COSMAC VIP trainer.  The first two versions had 256 -bytes of RAM and 8 toggle switches and LEDs to enter programs. The 1802 video chip was a break through technology for the late 1970's and when I built this it was the first computer my friends and family had ever seen. The CDP1982 chip has some 5000 transistors and a 2MHZ clock speed and was rumored to be the first "space rated" microprocessor.  
 
-The other fascinating technology from about that era was the Apollo Guidance Computer or (AGC). I have heard that a modern wrist watch has a much power as that machine - not true- I decided a "useful" project would be a video clock, so I combined the two to come up with this project. (at least the display part of the AGC called the Display Keyboard (DSKY).  
+The other fascinating technology from about that era was the Apollo Guidance Computer or (AGC). I have heard that a modern wrist watch has a much power as that machine - not true- I decided a "useful" project would be a video clock, so I combined the two to come up with this project. (at least the display part of the AGC called the Display Keyboard (DSKY). 
 
+##Scope 
+What this program is and isn't.  It does not run the original source code for Apollo, it only emulates some of the NOUN / VERB sequences and simulates them on the VIP PIXIE Graphics.  There are some pretty good simulators now that run the actual source code. To do this I would need to write an interpreter which would probably produce many lines of 1802 source code.  Since the original AGC ran at about the same clock speed (2048Hz) it would run many times slower and produce many more lines of code so I took the "demo" approach and wrote my version of these VERBs.  The NOUNS really don't do any thing currently. The following VERBS work:
+
+V35E - LAMP TEST the only difference is it will flash NOUN and VERB "All BALLS" until the "D" key is pressed.
+V16 - MONITOR DECIMAL in R1, R2, R3 Currently it only shows Mission Elapsed Time (displays Hours, Mins, and Secs on the DSKY)
+
+The following almost work:
+V21
+V22
+V23
+Currently they only blank the lines, so I still can't set my clock to the correct time!
+  
 ## History
-Only a switch, power wires, and a brief cleaning the COSMAC powered up. After resurrecting the computer, it powered up and the "Q" LED flashed to the key presses.  I had somehow remembered to hold in the "C" key and cycle the momentary switch would evoke the VIP MONITOR ROM.  I had no idea if the display worked.  I found a notebook with lots of info and keyed in a quick program to flash the LED - in the blind.
+Only a switch, power wires, and a brief cleaning the COSMAC powered up. After resurrecting the computer, it powered up and the "Q" LED flashed to the key presses.  I had somehow remembered to hold in the "C" key and cycle the momentary switch would evoke the VIP MONITOR ROM.  I had no idea if the display worked.  I found a notebook with lots of info and keyed in a quick program to flash the LED - in the blind.  Here are the VIP MONITOR Commands:
+KEY   OPERATION
+"0"   Memory Write (MW)
+"A"   Memory Read (MR)
+"B"   Tape Read (TR)
+"F"   Tape Write (TW)
 
+to start the monitor: RUN/HALT + "C"  - it is kind of a techy thing just push RUN/HLT then PRESS "C" release RUN/HLT while holding the "C" Key. 
+Enter "0000"
+"0" (MW)
 
 0000: 7A F8 0F BF 2F 9F 3A 04
 0008: 31 00 7B 30 01 00 00 00
-it works!
+cycle the RUN/HLT switch to run program in RAM at 0000
+
+##It works!
+
+Then I keyed in a 256 byte VIP clock program.  it was at the limit of what you want to key in by hand.  It too several key and edit sessions to get it all in correctly.  This reminded me of what the Apollo astronauts must have gone thru? Anyway, As this program got more complicated, it became impossible to do anything with it. I had hex listings I typed in and printed out.  I decided to try the A18 cross assembler. It worked great but now I had a bunch of hex digits- no real software. I converted the ASCII HEX file I had to binary and used DASMx140 to produce the source code.  You can find the original L000 labels and I left the CHECKSUM of the original clock in the header. 
+
+Here is what the early program looked like running: 
+[VIP CLOCK](https://www.youtube.com/watch?v=A4k2n_jvmC4)
 
 This is a work in progress so stay tuned...  I will put up some pictures and a few documents soon.
 
-## Some useful links: 
+## Some other useful links: 
  If you don't happen to have a 1979 COSMAC you can still run this program using this very nice simulator.  This emulator made writing debugging this extremely easy.  [Emma02](http://emma02.hobby-site.com/)  These tools were not available  when I struggled with writing software, this along with this cross assembler [A18 Cross Assembler](http://www.retrotechnology.com/memship/a18.html)
