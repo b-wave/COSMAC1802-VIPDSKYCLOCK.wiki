@@ -8,6 +8,7 @@ The other fascinating technology from about that era was the **Apollo Guidance C
 What this program is and isn't.  It does not run the original source code for Apollo, it only emulates some of the VERB + NOUN sequences and simulates them on the **_VIP 1861 PIXIE_** Graphics.  There are some pretty good simulators now that run the actual source code. To do this I would need to write an interpreter which would probably produce many lines of 1802 source code.  Since the original AGC ran at about the same clock speed (2048Hz) it would run many times slower and produce many more lines of code so I took the "demo" approach and wrote my version of these VERBs. 
  
 ##UPDATES:
+_**NOTE:**  8/4/15 The HEX and PRN do not match the .ASM I found an issue in VERB23 RTC move seconds. Only fixed it here but will upload the other files later.  _
 
 Version 02AUGUST2015:  Verb 16 (MONITOR DEC) works with NOUNs 65 and 36 only. Enter DECIMAL to R1 R2 and R3 works now _so the clock can finally be set!_ the E and C key functions are reversed, to save the REG press **[C]lear** to clear the register (start over) press **[E]nter** ley.  I know, it is a little off but the demo still works so I released the new version. The next experiment is to load this image onto the VIP through the cassette port.  
 Use:  
