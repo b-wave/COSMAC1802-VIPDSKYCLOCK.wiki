@@ -7,24 +7,27 @@ The other fascinating technology from about that era was the **Apollo Guidance C
 ##Scope 
 What this program is and isn't.  It does not run the original source code for Apollo, it only emulates some of the VERB + NOUN sequences and simulates them on the **_VIP 1861 PIXIE_** Graphics.  There are some pretty good simulators now that run the actual source code. To do this I would need to write an interpreter which would probably produce many lines of 1802 source code.  Since the original AGC ran at about the same clock speed (2048Hz) it would run many times slower and produce many more lines of code so I took the "demo" approach and wrote my version of these VERBs. 
  
+
+***
 ##UPDATES:
-_**NOTE:**  8/4/15 The HEX and PRN do not match the .ASM I found an issue in VERB23 RTC move seconds. Only fixed it here but will upload the other files later.  _
+
+Version 02AUGUST2015: Fixed issue in **VERB23** RTC move seconds. _Now_ you can set the clock.
 
 Version 02AUGUST2015:  Verb 16 (MONITOR DEC) works with NOUNs 65 and 36 only. Enter DECIMAL to R1 R2 and R3 works now _so the clock can finally be set!_ the E and C key functions are reversed, to save the REG press **[C]lear** to clear the register (start over) press **[E]nter** ley.  I know, it is a little off but the demo still works so I released the new version. The next experiment is to load this image onto the VIP through the cassette port.  
 Use:  
 
-> V16N65E  ("A" 1 6 "B" 65 "E"  -> Shows Mission Elapsed Time on R1, R2, and R3)
+> V16N65E  ("A" 1 6 "B" 6 5 "E"  -> Shows Mission Elapsed Time on R1, R2, and R3)
 
-> V16N36E  ("A" 1 6 "B" 36 "E"  -> Shows Mission Elapsed Time on R1, R2, and R3)
+> V16N36E  ("A" 1 6 "B" 3 6 "E"  -> Shows Mission Elapsed Time on R1, R2, and R3)
 
-> V35E ("A"3 5 "E") -> All REGs +88888 and Flashes VERB (V1, V2) and NOUN (N1, N2) and PROG (P1, P2) Displays...
+> V35E ("A" 3 5 "E") -> All REGs +88888 and Flashes VERB (V1, V2) and NOUN (N1, N2) and PROG (P1, P2) Displays...
 > NOTE: This will not stop after 5 seconds, to stop press the PRO Key "D" 
 
 > V36E ("A" 3 6 "E") clears R1, R2, R3, and resets NOUN, VERB and PROG Displays to "00"
 
 > V21E ("A" 2 1 "B" xx "E") Blanks REG1, "F" key will cycle thru signs, enter 5 digits...
-> NOTE: Issue with input will continue to write digits to VERBs 
-> NOTE: After 5 digits, press "C" (clear?) to ENTER save in REG1 to correct an error press "E" starts the line over
+> > NOTE: Issue with input will continue to write digits to VERBs 
+> > NOTE: After 5 digits, press "C" (clear?) to ENTER save in REG1 to correct an error press "E" starts the line over
 > (this is an issue that needs to be fixed, but it works functionally, just the "E" and "C" keys are swapped
 
 > V22E ("A" 2 2 "B" xx "E") Write to REG 2 ( Same as above) 
