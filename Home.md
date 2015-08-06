@@ -32,6 +32,10 @@ Use:
 > > NOTE: After 5 digits, press "C" (clear?) to ENTER save in REG1 to correct an error press "E" starts the line over
 > (this is an issue that needs to be fixed, but it works functionally, just the "E" and "C" keys are swapped
 
+> >  Example: 
+> > "A", "F", "F", 0, 0, 0, 2, 3, "C" sets REG1 to +00023 or 23: hours!
+> > "A", "F", "F", 0, 0, 0, 2, 3, "E" resets REG1 to retry enter R1 incase you made a mistake
+
 > V22E ("A" 2 2 "B" xx "E") Write to REG 2 ( Same as above) 
 
 > V23E ("A" 2 3 "B" xx "E") Write to REG 2 ( Same as above) 
