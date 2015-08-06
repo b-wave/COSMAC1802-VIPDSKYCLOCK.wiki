@@ -82,10 +82,12 @@ Here is what the early program looked like running:
 _This is a work in progress so stay tuned...  I will put up some pictures and a few documents soon._
 
 ## Some other useful links: 
- If you don't happen to have a 1979 COSMAC you can still run this program using this very nice simulator.  This emulator made writing debugging this extremely easy.  [Emma02](http://emma02.hobby-site.com/)  These tools were not available  when I struggled with writing software, this along with this cross assembler [A18 Cross Assembler](http://www.retrotechnology.com/memship/a18.html)
+ If you don't happen to have a 1979 COSMAC you can still run this program using this very nice simulator.  This emulator made writing debugging this extremely easy.  [Emma02](http://emma02.hobby-site.com/)  These tools were not available  when I struggled back in the day with writing software, this tool along with this cross assembler [A18 Cross Assembler](http://www.retrotechnology.com/memship/a18.html) and three decades of experience helelped make this a fun project. 
 
 
 ***
 ## Simulator
 Runs on an RCA VIP or if you don't happen to have a 40year old computer, it runs fine with an RCA 1802 Simulator:
 The hex file runs on the EMMA02 COSMAC Emulator.  [EMMA02](http://www.emma02.hobby-site.com/index_download.html)
+
+>By the way, it have only got it to run on the Emma02's VIP settings, I need to see why it won't run on generic COSMAC 1802. I am working on getting a .WAV file and cable to try to load this version on my real machine soon. 
