@@ -4,10 +4,10 @@ This project started as a test to see if a COSMAC 1082 VIP Microcomputer I built
 
 ![COSMAC 1802](http://1.bp.blogspot.com/-dDylyaqyn4I/Va1cLnidMvI/AAAAAAAAA7E/OPJJj_sCvFc/s1600/20150329_133352.jpg)
 
-The other fascinating technology from about that era was the **Apollo Guidance Computer** or **(AGC). **I have heard that a modern wrist watch has a much power as that machine - not true- I decided a "useful" project would be a video clock, so I combined the two to come up with this project. (at least the display part of the AGC called the **Display Keyboard (DSKY). **  Read all about a** real **emulator that even runs Apollo software. [Virtual AGC Homepage](http://www.ibiblio.org/apollo/)
+The other fascinating technology from about that era was the **Apollo Guidance Computer** or **(AGC). **I have heard that a modern wrist watch has a much power as that machine - not true- I decided a "useful" project would be a video clock, so I combined the two to come up with this project. (at least the display part of the AGC called the **Display Keyboard (DSKY). **  Read all about a real emulator that even runs Apollo software. [Virtual AGC Homepage](http://www.ibiblio.org/apollo/)
 
 ##Scope 
-What this program is and isn't.  It does not run the original source code for Apollo, it only emulates some of the VERB + NOUN sequences and simulates them on the **_VIP 1861 PIXIE_** Graphics.  There are some pretty good simulators now that run the actual source code. To do this I would need to write an interpreter which would probably produce many lines of 1802 source code.  Since the original AGC ran at about the same clock speed (2048Hz) it would run many times slower and produce many more lines of code so I took the "demo" approach and wrote my version of these VERBs. 
+What this program is and isn't.  It does not run the original source code for Apollo, it only emulates some of the VERB + NOUN sequences and simulates them on the **VIP 1861 PIXIE** Graphics.  There are some pretty good simulators now that run the actual source code. To do this I would need to write an interpreter which would probably produce many lines of 1802 source code.  Since the original AGC ran at about the same clock speed (2048Hz) it would run many times slower and produce many more lines of code so I took the "demo" approach and wrote my version of these VERBs. 
  
 
 ***
@@ -63,16 +63,15 @@ Next Enter "0000"
 
 "0" (MW)  
 
-0000: 7A F8 0F BF 2F 9F 3A 04  
-
-0008: 31 00 7B 30 01 00 00 00  
+`0000: 7A F8 0F BF 2F 9F 3A 04  `
+`0008: 31 00 7B 30 01 00 00 00`  
 
 
 Finally, cycle the **RUN/HLT **switch to run program in RAM at 0000
 
 ##It works!
 
-Then I keyed in a 256 byte VIP clock program it is at about the limit of what you want to key in by hand.  It took several key and edit sessions to get it all in correctly.  _Is This reminded me of what the Apollo astronauts must have gone thru?_  Anyway, As this program got more complicated, it became impossible to do anything with it. I had hex listings I typed in and printed out.  I decided to try the A18 cross assembler. It worked great but now I had a bunch of hex digits- no real software. I converted the ASCII HEX file I had to binary and used DASMx140 to produce the source code.  You can find the original L000 labels and I left the CHECKSUM of the original clock in the header. 
+Then I keyed in a 256 byte VIP clock program it is at about the limit of what you want to key in by hand.  It took several key and edit sessions to get it all in correctly.  _Is This reminded me of what the Apollo astronauts must have gone thru?_  Anyway, As this program got more complicated, it became impossible to do anything with it. I had hex listings I typed in and printed out.  I decided to try the A18 cross assembler. It worked great but now I had a bunch of hex digits- no real software. I converted the ASCII HEX file I had to binary and used [DASM140x](http://myweb.tiscali.co.uk/pclare/DASMx/) to produce the source code.  You can find the original L000 labels and I left the CHECKSUM of the original clock in the header. 
 
 Here is what the early program looked like running: 
 [VIP CLOCK](https://www.youtube.com/watch?v=A4k2n_jvmC4)
