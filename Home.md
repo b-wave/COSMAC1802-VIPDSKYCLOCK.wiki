@@ -56,7 +56,9 @@ KEY   OPERATION
 "B"   Tape Read (TR)
 "F"   Tape Write (TW)
 
-To start the monitor: _**RUN/HALT + "C"**_  - it is kind of a techy thing just push **_RUN/HLT _** switch then PRESS "C" release RUN/HLT while holding the "C" Key. 
+To start the monitor: _**RUN/HALT + "C"**_  - it is kind of a techy thing just push **RUN/HLT** switch then PRESS "C" release RUN/HLT while holding the "C" Key.  
+
+> As you can see in the video, i did not have the technique down solid yet!
 
 
 Next Enter "0000"  
