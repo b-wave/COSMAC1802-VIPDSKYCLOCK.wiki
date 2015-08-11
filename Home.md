@@ -15,6 +15,8 @@ What this program is and isn't.  It does not run the original source code for Ap
 
 Version 02AUGUST2015: Fixed issue in **VERB23** RTC move seconds. _Now_ you can set the clock.
 
+>  [DEMO of Latest S/W](https://www.youtube.com/watch?v=A4k2n_jvmC4)
+
 Version 02AUGUST2015:  Verb 16 (MONITOR DEC) works with NOUNs 65 and 36 only. Enter DECIMAL to R1 R2 and R3 works now _so the clock can finally be set!_ the E and C key functions are reversed, to save the REG press **[C]lear** to clear the register (start over) press **[E]nter** ley.  I know, it is a little off but the demo still works so I released the new version. The next experiment is to load this image onto the VIP through the cassette port.  
 Use:  
 
